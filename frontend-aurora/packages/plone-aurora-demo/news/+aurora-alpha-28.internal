@@ -1,0 +1,1 @@
+Update Aurora to 1.0.0-alpha.28, and regenerate the app from the current Cookieplone Aurora add-on template: it is now a thin React Router app that installs `@plone/aurora` from npm, with its versions from the `@plone/aurora` pnpm catalog, instead of a checkout of the Aurora core. @sneridagh
