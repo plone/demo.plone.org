@@ -36,6 +36,8 @@
   },
   "dependencies": {
     "@plone/aurora": "catalog:",
+    "@plone/skin-tuner": "1.0.0-alpha.2",
+    "@plone/xmas-theme": "1.0.0-alpha.3",
     "plone-aurora-demo": "workspace:*",
     "react": "catalog:",
     "react-dom": "catalog:",
@@ -44,6 +46,7 @@
   "devDependencies": {
     "@axe-core/playwright": "catalog:",
     "@playwright/test": "catalog:",
+    "@plone/react-router": "catalog:",
     "@react-router/dev": "catalog:",
     "@types/node": "catalog:",
     "@types/react": "catalog:",

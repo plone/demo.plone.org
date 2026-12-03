@@ -3,7 +3,6 @@
 A new add-on for Plone Aurora, demonstrating how to create a Volto add-on and integrate it into the demo.plone.org site.
 
 [![npm](https://img.shields.io/npm/v/plone-aurora-demo)](https://www.npmjs.com/package/plone-aurora-demo)
-[![](https://img.shields.io/badge/-Storybook-ff4785?logo=Storybook&logoColor=white&style=flat-square)](https://collective.github.io/plone-aurora-demo/)
 [![Code analysis checks](https://github.com/collective/plone-aurora-demo/actions/workflows/code.yml/badge.svg)](https://github.com/collective/plone-aurora-demo/actions/workflows/code.yml)
 [![Unit tests](https://github.com/collective/plone-aurora-demo/actions/workflows/unit.yml/badge.svg)](https://github.com/collective/plone-aurora-demo/actions/workflows/unit.yml)
 
@@ -88,8 +87,6 @@ release-dry-run                  Dry-run the release of the add-on on npmjs.org
 test                             Run unit tests
 ci-test                          Run unit tests in CI
 backend-docker-start             Starts a Docker-based backend for development
-storybook-start                  Start Storybook server on port 6006
-storybook-build                  Build Storybook
 acceptance-frontend-dev-start    Start acceptance frontend in development mode
 acceptance-frontend-prod-start   Start acceptance frontend in production mode
 acceptance-backend-start         Start backend acceptance server
@@ -217,4 +214,4 @@ The project is licensed under the MIT license.
 
 ## Credits and Acknowledgements 🙏
 
-Crafted with care by **Generated using [Cookieplone (2.0.0)](https://github.com/plone/cookieplone) and [cookieplone-templates (b043518)](https://github.com/plone/cookieplone-templates/commit/b04351899ba5de14714b724d40e4a2e8f4765bc7) on 2026-12-01 14:08:07.090592**. A special thanks to all contributors and supporters!
+Crafted with care by **Generated using [Cookieplone (2.0.0)](https://github.com/plone/cookieplone) and [cookieplone-templates (5e54eda)](https://github.com/plone/cookieplone-templates/commit/5e54eda4ccc3a9500fc8469c931710ac97b3787a) on 2026-12-03 14:54:04.553726**. A special thanks to all contributors and supporters!
