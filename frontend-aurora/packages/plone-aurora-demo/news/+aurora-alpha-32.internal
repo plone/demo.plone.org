@@ -1,0 +1,1 @@
+Update Aurora to 1.0.0-alpha.32, with the new theming of 1.0.0-alpha.31, and the scaffold to cookieplone-templates 5e54eda: the styles files of the add-on, the signed login cookie of the acceptance tests, and no Storybook. @sneridagh
