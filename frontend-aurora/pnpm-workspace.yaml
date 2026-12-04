@@ -16,7 +16,7 @@ packages:
 # Add a `catalog` here to add versions, or to change one of Plone Aurora's.
 # See https://pnpm.io/config-dependencies and https://pnpm.io/catalogs
 configDependencies:
-  '@plone/aurora': 1.0.0-alpha.32
+  '@plone/aurora': 1.0.0-alpha.33
 
 # pnpm waits a day before it installs a new release (`minimumReleaseAge`).
 # Install a Plone Aurora release, and the `@plone/*` packages that go with it,
