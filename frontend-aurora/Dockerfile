@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # The version of `@plone/aurora` in the `configDependencies` of
 # `pnpm-workspace.yaml`. `make build-image` and the CI pass it.
-ARG AURORA_VERSION=1.0.0-alpha.32
+ARG AURORA_VERSION=1.0.0-alpha.33
 FROM plone/aurora-builder:${AURORA_VERSION} AS builder
 
 # The app and its add-ons in `packages/`, without what `.dockerignore` lists,
