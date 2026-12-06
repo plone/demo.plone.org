@@ -6,8 +6,8 @@ importers:
   .:
     configDependencies:
       '@plone/aurora':
-        specifier: 1.0.0-alpha.33
-        version: 1.0.0-alpha.33
+        specifier: 1.0.0-alpha.35
+        version: 1.0.0-alpha.35
     packageManagerDependencies:
       pnpm:
         specifier: 12.14.0
@@ -15,8 +15,8 @@ importers:
 
 packages:
 
-  '@plone/aurora@1.0.0-alpha.33':
-    resolution: {integrity: sha512-nL9Q+9quuaeLvaR0QIvbna8wqt5vAxtXCRpnD3/IOPaYF/BtsOosxkKsdwteISAnkGXwofUaGscKHjjAuko5Yg==}
+  '@plone/aurora@1.0.0-alpha.35':
+    resolution: {integrity: sha512-7exBENxHNbXeNCVx0EMJtPdNDksvQfIpYp+dJVoQA5WhoFwGx9mXQZ8uIgPI8OkmVYYiomHEV5Il0Gqq1mt6Dg==}
 
   '@pnpm/exe.android-arm64@12.14.0':
     resolution: {integrity: sha512-+iSh7x21C3A2hqc+Z0ZmbKTcn6YNlzrXM142PsnQH/dLj0DYxFzoBvc6XAnL/yfQ5nnH2ebBiRj/zVxr61fZbQ==}
@@ -102,7 +102,7 @@ packages:
 
 snapshots:
 
-  '@plone/aurora@1.0.0-alpha.33': {}
+  '@plone/aurora@1.0.0-alpha.35': {}
 
   '@pnpm/exe.android-arm64@12.14.0':
     optional: true
@@ -179,11 +179,11 @@ catalogs:
       specifier: ^1.60.0
       version: 1.65.1
     '@plone/aurora':
-      specifier: 1.0.0-alpha.33
-      version: 1.0.0-alpha.33
+      specifier: 1.0.0-alpha.35
+      version: 1.0.0-alpha.35
     '@plone/icons':
-      specifier: 1.0.0-alpha.6
-      version: 1.0.0-alpha.6
+      specifier: 1.0.0-alpha.7
+      version: 1.0.0-alpha.7
     '@plone/react-router':
       specifier: 2.0.0-alpha.11
       version: 2.0.0-alpha.11
@@ -194,8 +194,8 @@ catalogs:
       specifier: 4.0.0-alpha.0
       version: 4.0.0-alpha.0
     '@plone/types':
-      specifier: 3.0.0-alpha.14
-      version: 3.0.0-alpha.14
+      specifier: 3.0.0-alpha.15
+      version: 3.0.0-alpha.15
     '@react-router/dev':
       specifier: 8.5.0
       version: 8.5.0
@@ -267,6 +267,27 @@ catalogs:
       version: 4.1.12
 
 overrides:
+  '@plone/agave@^1.0.0-0': 1.0.0-alpha.14
+  '@plone/aurora@^1.0.0-0': 1.0.0-alpha.35
+  '@plone/blocks@^1.0.0-0': 1.0.0-alpha.25
+  '@plone/client@^2.0.0-0': 2.0.0-alpha.16
+  '@plone/cmsui@^1.0.0-0': 1.0.0-alpha.24
+  '@plone/components@^5.0.0-0': 5.0.0-alpha.10
+  '@plone/contents@^1.0.0-0': 1.0.0-alpha.11
+  '@plone/controlpanels@^1.0.0-0': 1.0.0-alpha.6
+  '@plone/devtools@^1.0.0-0': 1.0.0-alpha.1
+  '@plone/helpers@^2.0.0-0': 2.0.0-alpha.14
+  '@plone/icons@^1.0.0-0': 1.0.0-alpha.7
+  '@plone/layout@^1.0.0-0': 1.0.0-alpha.25
+  '@plone/plate@^1.0.0-0': 1.0.0-alpha.35
+  '@plone/publicui@^1.0.0-0': 1.0.0-alpha.17
+  '@plone/quanta@^1.0.0-0': 1.0.0-alpha.10
+  '@plone/react-router@^2.0.0-0': 2.0.0-alpha.11
+  '@plone/registry@^4.0.0-0': 4.0.0-alpha.11
+  '@plone/scripts@^4.0.0-0': 4.0.0-alpha.0
+  '@plone/skin-tuner@^1.0.0-0': 1.0.0-alpha.3
+  '@plone/theming@^1.0.0-0': 1.0.0-alpha.14
+  '@plone/types@^3.0.0-0': 3.0.0-alpha.15
   react: ^19.2.7
   react-dom: ^19.2.7
   jotai: ^2.12.5
@@ -279,13 +300,13 @@ importers:
     dependencies:
       '@plone/aurora':
         specifier: 'catalog:'
-        version: 1.0.0-alpha.33(@babel/template@7.29.7)(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(csstype@3.2.4)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(solid-js@1.9.20)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 1.0.0-alpha.35(@babel/template@7.29.7)(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(csstype@3.2.4)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(solid-js@1.9.20)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/skin-tuner':
-        specifier: 1.0.0-alpha.2
-        version: 1.0.0-alpha.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/xmas-theme':
         specifier: 1.0.0-alpha.3
-        version: 1.0.0-alpha.3(81b9e2b25ca01699e955f43f2d3c6229)
+        version: 1.0.0-alpha.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/xmas-theme':
+        specifier: 1.0.0-alpha.4
+        version: 1.0.0-alpha.4(4412e414777a82485b7efce9c4dfe373)
       plone-aurora-demo:
         specifier: workspace:*
         version: link:packages/plone-aurora-demo
@@ -380,7 +401,7 @@ importers:
     devDependencies:
       '@plone/icons':
         specifier: 'catalog:'
-        version: 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry':
         specifier: 'catalog:'
         version: 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
@@ -389,7 +410,7 @@ importers:
         version: 4.0.0-alpha.0(debug@4.3.4(supports-color@7.2.0))(supports-color@7.2.0)
       '@plone/types':
         specifier: 'catalog:'
-        version: 3.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 3.0.0-alpha.15(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/react':
         specifier: 'catalog:'
         version: 19.3.3
@@ -1915,8 +1936,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@plone/agave@1.0.0-alpha.13':
-    resolution: {integrity: sha512-q3j8IX7+MoAYLtcER1BQf5KiIOuc0CTnC4V1wn2m1KXXGpYTkgo+OiJ+Pq00BMSSg9/b2dN7uFXex7nm0/vXZw==}
+  '@plone/agave@1.0.0-alpha.14':
+    resolution: {integrity: sha512-uwCXGHlgA3XdCbgOcQAsvsCSxSFxKZHFqdzKyyu3BgUxLPJ7vGl6zwtCCMzCBFvqxSDjygIfKjrxS9qN5aEnow==}
     peerDependencies:
       react: ^19.2.7
       react-dom: ^19.2.7
@@ -1924,8 +1945,8 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/aurora@1.0.0-alpha.33':
-    resolution: {integrity: sha512-nL9Q+9quuaeLvaR0QIvbna8wqt5vAxtXCRpnD3/IOPaYF/BtsOosxkKsdwteISAnkGXwofUaGscKHjjAuko5Yg==}
+  '@plone/aurora@1.0.0-alpha.35':
+    resolution: {integrity: sha512-7exBENxHNbXeNCVx0EMJtPdNDksvQfIpYp+dJVoQA5WhoFwGx9mXQZ8uIgPI8OkmVYYiomHEV5Il0Gqq1mt6Dg==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
@@ -1935,8 +1956,8 @@ packages:
       react-router: ^8.0.0
       vite: ^8.0.0
 
-  '@plone/blocks@1.0.0-alpha.23':
-    resolution: {integrity: sha512-So0ZgNT5ynYlBU3dh8vh32ctzKWUtREh5h3s3IkK6mVk+gnbemHdhl4rjpONjVL2Lf7kXCPgZIUcy+cYWlrRwA==}
+  '@plone/blocks@1.0.0-alpha.25':
+    resolution: {integrity: sha512-rhNVvMzF1X2MmbJEF/sjyRXxbGZvfaVFh79r0KuCFwQll/d5Cw+1FP4yJg3N1DyhtjUQPO4SVsqpz8lw1zkQow==}
     peerDependencies:
       i18next: ^26.3.6
       react: ^19.2.7
@@ -1945,8 +1966,17 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/blocks@1.0.0-alpha.24':
-    resolution: {integrity: sha512-etsIH6GncNPDXd+NM1wJZTHHX3+gRgeH8qT998wmFmxOnDhz2CZIwTHd/reBiP7d5MPiosYibLT+7mHA+l0T8Q==}
+  '@plone/client@2.0.0-alpha.16':
+    resolution: {integrity: sha512-bPRZ85UaGh0RfL9oU4p8rWpjnrbbCW9GDMoC1HE3Y6aRA1Z5uKd4uwXfGoSCv51/je8CGBrXRngKqiRJ5bDF8Q==}
+    peerDependencies:
+      react: ^19.2.7
+      react-dom: ^19.2.7
+    peerDependenciesMeta:
+      react-dom:
+        optional: true
+
+  '@plone/cmsui@1.0.0-alpha.24':
+    resolution: {integrity: sha512-Xyx9lN6vVo5PPEs28iqQ46JuqD+k6RumJ2+nee0QuvIZGAFM6nCgmkGlBVbK2aHJGKdsWHQmVmgjNZrK9G32OQ==}
     peerDependencies:
       i18next: ^26.3.6
       react: ^19.2.7
@@ -1955,8 +1985,8 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/client@2.0.0-alpha.14':
-    resolution: {integrity: sha512-cBCOS13E9UF3EZIk+4sPQlSfB8SQpe3X9MDltkbv+AgbRnel9sxxDEwaMSU1itiYD4zLQJjU9r4AjgNpILWGkA==}
+  '@plone/components@5.0.0-alpha.10':
+    resolution: {integrity: sha512-y1jXsVKjQJQBS2tuS0D0pk5Zh8Gq4e1SPmqbT48h8AQP5m/bIqR1ZKvyz7Y3eDOhEUB1H8fTZhuEY7cMonT3Pg==}
     peerDependencies:
       react: ^19.2.7
       react-dom: ^19.2.7
@@ -1964,27 +1994,8 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/cmsui@1.0.0-alpha.23':
-    resolution: {integrity: sha512-xgCVkgxV/F4sM0y4uR7n1WQw7avuQU6t3io90zSIhaMiqz0qw4TXI5PALb9qdh8r7SmNSZrY0VeAsMVXBvixdw==}
-    peerDependencies:
-      i18next: ^26.3.6
-      react: ^19.2.7
-      react-dom: ^19.2.7
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
-
-  '@plone/components@5.0.0-alpha.9':
-    resolution: {integrity: sha512-AgqMy7THHKGuKjIvQ9h5gdD/DsDmQiOWPSEQbBzuQDiizWZdx0xkgA0Xr8D8UeWEwFFP1ZySsfwg8j7zM+5pOQ==}
-    peerDependencies:
-      react: ^19.2.7
-      react-dom: ^19.2.7
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
-
-  '@plone/contents@1.0.0-alpha.10':
-    resolution: {integrity: sha512-MYhPd2H/KA56JhdM8tBAmGChy8O60mRBrBSgfXXfIpcRnDI+4Qr2GhZZJ2lPJVFI6RYnD7/adILzROGIfx3O8A==}
+  '@plone/contents@1.0.0-alpha.11':
+    resolution: {integrity: sha512-HtLavoynusqw9bX4Io4WLNLuTZtoV1KJCwTu2mCqwz4gGO+Nnt1KilpnQvhe+JOFG9wbALG7iJEUv6yjuhpClg==}
     peerDependencies:
       i18next: ^26.3.6
       react: ^19.2.7
@@ -2013,28 +2024,18 @@ packages:
       react-router: ^7.15.0 || ^8.0.0
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@plone/helpers@2.0.0-alpha.12':
-    resolution: {integrity: sha512-UJLh8bPE0ejUaodqkc2k3HI94VrEgbXYtgoBQBA/eJe3GyPR6CxkfhZ+UKeom7GPN92/qu0MsLxphDl9V0v8dA==}
+  '@plone/helpers@2.0.0-alpha.14':
+    resolution: {integrity: sha512-pdGcbHtdQVeY8qNP2H5Lsda766ffllwaqbupZRNl3lkIqWpAWk422VEVzpFRMIAmeyT0pSHJ379sVaFSpDAVkQ==}
     peerDependencies:
-      '@plone/registry': ^3.0.0 || ^4.0.0-alpha.0
+      '@plone/registry': 4.0.0-alpha.11
       react: ^19.2.7
       react-dom: ^19.2.7
     peerDependenciesMeta:
       react-dom:
         optional: true
 
-  '@plone/helpers@2.0.0-alpha.13':
-    resolution: {integrity: sha512-lvXAnpSjcaHx0HojUYPzKvSnWerK4L0C+6hQ24w4joRUaHBRuNCUXfOusM/A/EwTUxqwMVH3gtqctDJDvWJiEA==}
-    peerDependencies:
-      '@plone/registry': ^3.0.0 || ^4.0.0-alpha.0
-      react: ^19.2.7
-      react-dom: ^19.2.7
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
-
-  '@plone/icons@1.0.0-alpha.6':
-    resolution: {integrity: sha512-+F2n8TD1EdNOPtlf8PSWMpU1O143W383GgGL0mXpHuhQTRVECs2+9Hnei/gqinadz4E4P7PZbrMtQBjeKNrD5w==}
+  '@plone/icons@1.0.0-alpha.7':
+    resolution: {integrity: sha512-CjknTBf0jQmBSb2tlQ3VNbHRTtS8h63i5vgGbruEkud2xlpaq/dUDdN0BRjuatyT0KkqMQ73yVy9jmZAyyCTTw==}
     peerDependencies:
       react: ^19.2.7
       react-dom: ^19.2.7
@@ -2045,8 +2046,8 @@ packages:
       vite:
         optional: true
 
-  '@plone/layout@1.0.0-alpha.23':
-    resolution: {integrity: sha512-4m7iic8PNaccAlYeWakIsHO2gMkssQHb8Gu6WdOhKi6iKkidkZ2GtgL/H95MC6wbzLUrXNpPhsO0lmjnmQSPaA==}
+  '@plone/layout@1.0.0-alpha.25':
+    resolution: {integrity: sha512-Ns60Zg39veO95ZJNqqn5//wnAul18U4YRU1CiZMElGRh2Y5nKw9t+3m5XIpqsaIveYo8fjDm56wLm9bnSkGXjg==}
     peerDependencies:
       i18next: ^26.3.6
       react: ^19.2.7
@@ -2055,32 +2056,11 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/layout@1.0.0-alpha.24':
-    resolution: {integrity: sha512-t9xegyfLt71IdF6Emfr8ofH9L0Pu3BJMTOuMgrw6nqs/+9LAAbcwMjzcKA34hGoM0Rtq3TQa8gJ8iATM6YDSCA==}
+  '@plone/plate@1.0.0-alpha.35':
+    resolution: {integrity: sha512-nQdlGEWHR6rWCsu6OC/CcTQH00HFAToWjVONllpx86Ds3PtiYuhTSbr6PB7Cq/d1SVvOJggrzfdSJ8bKoiSLWQ==}
     peerDependencies:
-      i18next: ^26.3.6
-      react: ^19.2.7
-      react-dom: ^19.2.7
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
-
-  '@plone/plate@1.0.0-alpha.33':
-    resolution: {integrity: sha512-0nDGUc4Oy/INng9ih6ZCmz5x3uaQGF0cSc2h8UNuCmM4DQofhfxK63C/RmssN1XuDkSYc2pArN4uwFcXBq4H7A==}
-    peerDependencies:
-      '@plone/icons': ^1.0.0-alpha.0
-      '@plone/registry': ^3.0.0 || ^4.0.0-alpha.0
-      react: ^19.2.7
-      react-dom: ^19.2.7
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
-
-  '@plone/plate@1.0.0-alpha.34':
-    resolution: {integrity: sha512-uOQ+2tyeIE9BDn6I5dBNTLIRqrxcgYERxRxFUuD7sNql0Y+rdMyO5ruWPADCi6J4x2h5gZQJWO9yKRt+0dzCww==}
-    peerDependencies:
-      '@plone/icons': ^1.0.0-alpha.0
-      '@plone/registry': ^3.0.0 || ^4.0.0-alpha.0
+      '@plone/icons': 1.0.0-alpha.7
+      '@plone/registry': 4.0.0-alpha.11
       react: ^19.2.7
       react-dom: ^19.2.7
     peerDependenciesMeta:
@@ -2135,23 +2115,14 @@ packages:
     resolution: {integrity: sha512-UgOmHyI9mhyeuhqbZJeQs1Nt37PPNYYSzpw+yVlUjGZL6Pj37J09zngSjNGBjJbPaiHxUjfog3U+Wy1/X6GIQA==}
     hasBin: true
 
-  '@plone/skin-tuner@1.0.0-alpha.2':
-    resolution: {integrity: sha512-8X5yxeKNTGJ236RecoQ4dU7overcdLV/PDz6sqOW2DWRuE2fz7DWaURIOCV1+iPFSgRcCLNzlyr7jNNYF5UXEg==}
+  '@plone/skin-tuner@1.0.0-alpha.3':
+    resolution: {integrity: sha512-w5TzgS9vRrqJSYhBFtvMSRSZY3dsoW/UymKYOlKKf0I6zWhXe54Pibr5ZEC9oepKL0j5s/cYJQNd5Ww1Yz7D1g==}
     peerDependencies:
       react: ^19.2.7
       react-dom: ^19.2.7
 
-  '@plone/theming@1.0.0-alpha.13':
-    resolution: {integrity: sha512-IuVuY74/Jj+JyTE1gvhF8cru7FoJRdmgored5YU1TNU9+3MTy0/UygacLGsJKyoJL4Sunw7/UuolVBICk1ekQw==}
-    peerDependencies:
-      react: ^19.2.7
-      react-dom: ^19.2.7
-    peerDependenciesMeta:
-      react-dom:
-        optional: true
-
-  '@plone/types@3.0.0-alpha.13':
-    resolution: {integrity: sha512-0UX7yXGsW5ji09H7veujOzEU6+MMtgI/YPfDn4Hl8bzz0aMIIZly8HrPc5ryQUGGfQ4rD0WNtRhh888y8N1v0g==}
+  '@plone/theming@1.0.0-alpha.14':
+    resolution: {integrity: sha512-L4wggYnmoKou5gdyhUqPBr8rKChoP4SYaGlYBxJMZwdq5QYxUg/x1xtTcMCG6EO5mXrQ/kRTFIw1iTA0hd/NVg==}
     peerDependencies:
       react: ^19.2.7
       react-dom: ^19.2.7
@@ -2159,8 +2130,8 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/types@3.0.0-alpha.14':
-    resolution: {integrity: sha512-2JJ0TQvyPOItnsNrxdLlpSMHh98ysROGF8qH++/dAPG26D3aU2uV22syS82awGADW8OrK77kTj8Nv+SOXRjDrw==}
+  '@plone/types@3.0.0-alpha.15':
+    resolution: {integrity: sha512-FHDapmHfgPqWEDj6KWc2qgPKzKQdgS8SGUGxinykXys2XpglKusV7FAQ6UaGXRwu4MvRlzaYj5wnCMX9g44s5A==}
     peerDependencies:
       react: ^19.2.7
       react-dom: ^19.2.7
@@ -2168,12 +2139,12 @@ packages:
       react-dom:
         optional: true
 
-  '@plone/xmas-theme@1.0.0-alpha.3':
-    resolution: {integrity: sha512-vkJX8fVGETcoOLNgyyR6gouqDBnyE7tmb0AulIzbb0pyRU//7w0UYUGtQX+fDC5nGno5jnyr3SJyC5ksNCllEw==}
+  '@plone/xmas-theme@1.0.0-alpha.4':
+    resolution: {integrity: sha512-S6eBvNIRI0QjKwCz9Xr5mMIJ12pf4WZRpIDKvS7lUZ0hQARoe3tywXjcyRX8TOBWjXStbwh2uFfr0o02O6brHA==}
     peerDependencies:
-      '@plone/agave': ^1.0.0-alpha.13
-      '@plone/plate': ^1.0.0-alpha.33
-      '@plone/registry': ^4.0.0-alpha.11
+      '@plone/agave': 1.0.0-alpha.14
+      '@plone/plate': 1.0.0-alpha.35
+      '@plone/registry': 4.0.0-alpha.11
       i18next: ^26.3.6
       react: ^19.2.7
       react-dom: ^19.2.7
@@ -8824,11 +8795,11 @@ snapshots:
     dependencies:
       playwright: 1.65.1
 
-  '@plone/agave@1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/agave@1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/theming': 1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/theming': 1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       react: 19.3.1
       tailwind-merge: 3.7.1
       tailwind-variants: 3.3.1(tailwind-merge@3.7.1)(tailwindcss@4.3.5)
@@ -8843,28 +8814,28 @@ snapshots:
       - typescript
       - vite
 
-  '@plone/aurora@1.0.0-alpha.33(@babel/template@7.29.7)(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(csstype@3.2.4)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(solid-js@1.9.20)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/aurora@1.0.0-alpha.35(@babel/template@7.29.7)(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(csstype@3.2.4)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(solid-js@1.9.20)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.16(supports-color@7.2.0)
       '@babel/preset-typescript': 7.29.16(@babel/core@7.29.16(supports-color@7.2.0))(supports-color@7.2.0)
-      '@plone/agave': 1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/blocks': 1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/client': 2.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/cmsui': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/contents': 1.0.0-alpha.10(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/agave': 1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/blocks': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/client': 2.0.0-alpha.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/cmsui': 1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/contents': 1.0.0-alpha.11(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/controlpanels': 1.0.0-alpha.6(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/devtools': 1.0.0-alpha.1(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(solid-js@1.9.20)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.13(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/layout': 1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/plate': 1.0.0-alpha.34(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/layout': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/plate': 1.0.0-alpha.35(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/publicui': 1.0.0-alpha.17(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/react-router': 2.0.0-alpha.11(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/theming': 1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/types': 3.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/theming': 1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/types': 3.0.0-alpha.15(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-router/dev': 8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@react-router/express': 8.5.0(express@5.3.0(supports-color@7.2.0))(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.9.3)
       '@tailwindcss/vite': 4.3.5(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
@@ -8911,12 +8882,13 @@ snapshots:
       - use-sync-external-store
       - utf-8-validate
 
-  '@plone/blocks@1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/blocks@1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/layout': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/layout': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/plate': 1.0.0-alpha.35(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       clsx: 2.1.1
       i18next: 26.7.2(typescript@5.9.3)
@@ -8944,40 +8916,7 @@ snapshots:
       - use-sync-external-store
       - vite
 
-  '@plone/blocks@1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
-    dependencies:
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.13(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/layout': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      clsx: 2.1.1
-      i18next: 26.7.2(typescript@5.9.3)
-      react: 19.3.1
-      react-i18next: 15.7.4(i18next@26.7.2(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
-    optionalDependencies:
-      react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@babel/template'
-      - '@emoji-mart/data'
-      - '@playwright/test'
-      - '@svgr/core'
-      - '@types/hoist-non-react-statics'
-      - '@types/lodash'
-      - '@types/node'
-      - '@types/react'
-      - '@types/react-dom'
-      - immer
-      - react-native
-      - rollup
-      - scheduler
-      - supports-color
-      - typescript
-      - use-sync-external-store
-      - vite
-
-  '@plone/client@2.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@plone/client@2.0.0-alpha.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       query-string: 9.5.1
       react: 19.3.1
@@ -8985,19 +8924,19 @@ snapshots:
     optionalDependencies:
       react-dom: 19.3.1(react@19.3.1)
 
-  '@plone/cmsui@1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/cmsui@1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@internationalized/date': 3.12.4
       '@platejs/floating': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@platejs/link': 53.3.5(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/blocks': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/client': 2.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/blocks': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/client': 2.0.0-alpha.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/controlpanels': 1.0.0-alpha.6(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/layout': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/plate': 1.0.0-alpha.33(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/layout': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/plate': 1.0.0-alpha.35(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/react-router': 2.0.0-alpha.11(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
@@ -9044,9 +8983,9 @@ snapshots:
       - use-sync-external-store
       - vite
 
-  '@plone/components@5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/components@5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       clsx: 2.1.1
       react: 19.3.1
       react-aria: 3.53.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9060,13 +8999,13 @@ snapshots:
       - typescript
       - vite
 
-  '@plone/contents@1.0.0-alpha.10(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/contents@1.0.0-alpha.11(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/client': 2.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/cmsui': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/layout': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/client': 2.0.0-alpha.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/cmsui': 1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/layout': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/react-router': 2.0.0-alpha.11(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
@@ -9078,6 +9017,7 @@ snapshots:
       react-aria-components: 1.22.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-i18next: 15.7.4(i18next@26.7.2(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
       react-router: 8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-stately: 3.51.0(react@19.3.1)
       tailwind-merge: 3.7.1
       tailwind-variants: 3.3.1(tailwind-merge@3.7.1)(tailwindcss@4.3.5)
       tailwindcss: 4.3.5
@@ -9108,8 +9048,8 @@ snapshots:
 
   '@plone/controlpanels@1.0.0-alpha.6(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(tailwindcss@4.3.5)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       jotai: 2.20.3(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
@@ -9148,7 +9088,7 @@ snapshots:
       - solid-js
       - utf-8-validate
 
-  '@plone/helpers@2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@plone/helpers@2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       jotai: 2.20.3(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1)
@@ -9162,23 +9102,9 @@ snapshots:
       - '@babel/template'
       - '@types/react'
 
-  '@plone/helpers@2.0.0-alpha.13(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      jotai: 2.20.3(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1)
-      jotai-optics: 0.4.0(jotai@2.20.3(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1))(optics-ts@2.4.1)
-      optics-ts: 2.4.1
-      react: 19.3.1
-    optionalDependencies:
-      react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@babel/template'
-      - '@types/react'
-
-  '@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
-    dependencies:
-      '@plone/types': 3.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/types': 3.0.0-alpha.15(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-aria/utils': 3.34.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-spectrum/utils': 3.13.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(supports-color@7.2.0)
@@ -9195,12 +9121,12 @@ snapshots:
       - supports-color
       - typescript
 
-  '@plone/layout@1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/layout@1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/plate': 1.0.0-alpha.33(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/plate': 1.0.0-alpha.35(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       clsx: 2.1.1
@@ -9235,47 +9161,7 @@ snapshots:
       - use-sync-external-store
       - vite
 
-  '@plone/layout@1.0.0-alpha.24(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
-    dependencies:
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.13(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/plate': 1.0.0-alpha.34(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))
-      '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      clsx: 2.1.1
-      i18next: 26.7.2(typescript@5.9.3)
-      lodash.sortby: 4.7.0
-      pretty-bytes: 7.2.0
-      react: 19.3.1
-      react-aria: 3.53.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-aria-components: 1.22.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-i18next: 15.7.4(i18next@26.7.2(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
-      react-router: 8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      rrule: 2.8.1
-    optionalDependencies:
-      react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@babel/template'
-      - '@emoji-mart/data'
-      - '@playwright/test'
-      - '@svgr/core'
-      - '@types/hoist-non-react-statics'
-      - '@types/lodash'
-      - '@types/node'
-      - '@types/react'
-      - '@types/react-dom'
-      - immer
-      - react-native
-      - rollup
-      - scheduler
-      - supports-color
-      - typescript
-      - use-sync-external-store
-      - vite
-
-  '@plone/plate@1.0.0-alpha.33(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))':
+  '@plone/plate@1.0.0-alpha.35(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@ai-sdk/react': 4.0.119(react@19.3.1)(zod@4.6.7)
       '@ariakit/react': 0.4.44(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9307,8 +9193,9 @@ snapshots:
       '@platejs/table': 53.0.9(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@platejs/toc': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@platejs/toggle': 53.0.0(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@radix-ui/react-alert-dialog': 1.2.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-avatar': 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9357,6 +9244,7 @@ snapshots:
       - '@babel/template'
       - '@emoji-mart/data'
       - '@playwright/test'
+      - '@svgr/core'
       - '@types/hoist-non-react-statics'
       - '@types/lodash'
       - '@types/node'
@@ -9364,117 +9252,25 @@ snapshots:
       - '@types/react-dom'
       - immer
       - react-native
+      - rollup
       - scheduler
       - supports-color
       - typescript
       - use-sync-external-store
-
-  '@plone/plate@1.0.0-alpha.34(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))':
-    dependencies:
-      '@ai-sdk/react': 4.0.119(react@19.3.1)(zod@4.6.7)
-      '@ariakit/react': 0.4.44(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/ai': 53.5.3(@ai-sdk/react@4.0.119(react@19.3.1)(zod@4.6.7))(ai@7.0.116(zod@4.6.7))(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)
-      '@platejs/basic-nodes': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/basic-styles': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/callout': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/caption': 53.0.0(@types/react@19.3.3)(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/code-block': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/combobox': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/comment': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/dnd': 53.3.8(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dnd-html5-backend@16.0.1)(react-dnd@16.0.1(@types/node@26.6.11)(@types/react@19.3.3)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/docx': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/emoji': 53.1.7(@emoji-mart/data@1.2.1)(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/floating': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/indent': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/juice': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/layout': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/link': 53.3.5(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/list': 53.3.13(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/markdown': 53.5.3(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)
-      '@platejs/media': 53.1.4(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/mention': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/playwright': 53.0.0(@playwright/test@1.65.1)(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/resizable': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/selection': 53.1.6(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/slash-command': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/suggestion': 53.2.3(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/table': 53.0.9(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/toc': 53.0.0(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@platejs/toggle': 53.0.0(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(platejs@53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/helpers': 2.0.0-alpha.13(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@radix-ui/react-alert-dialog': 1.2.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-avatar': 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-checkbox': 1.4.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-context-menu': 2.4.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-dialog': 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-dropdown-menu': 2.2.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-popover': 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-separator': 1.2.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
-      '@radix-ui/react-toolbar': 1.2.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-tooltip': 1.4.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@udecode/cn': 49.0.15(@types/react@19.3.3)(class-variance-authority@0.7.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwind-merge@3.7.1)
-      ai: 7.0.116(zod@4.6.7)
-      class-variance-authority: 0.7.1
-      clsx: 2.1.1
-      cmdk: 1.1.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      html2canvas-pro: 2.6.6
-      jotai: 2.20.3(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1)
-      lodash.debounce: 4.0.8
-      lowlight: 3.3.0
-      lucide-react: 0.544.0(react@19.3.1)
-      pdf-lib: 1.17.1
-      platejs: 53.5.2(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(use-sync-external-store@1.7.0(react@19.3.1))
-      react: 19.3.1
-      react-aria: 3.53.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-aria-components: 1.22.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-dnd: 16.0.1(@types/node@26.6.11)(@types/react@19.3.3)(react@19.3.1)
-      react-dnd-html5-backend: 16.0.1
-      react-lite-youtube-embed: 2.6.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-textarea-autosize: 8.5.9(@types/react@19.3.3)(react@19.3.1)
-      remark-gfm: 4.0.1(supports-color@7.2.0)
-      sonner: 2.0.8(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      tailwind-merge: 3.7.1
-      tailwind-scrollbar-hide: 4.0.0(tailwindcss@4.3.5)
-      tailwind-variants: 3.3.1(tailwind-merge@3.7.1)(tailwindcss@4.3.5)
-      tailwindcss: 4.3.5
-      tailwindcss-animate: 1.0.7(tailwindcss@4.3.5)
-      tw-animate-css: 1.4.0
-      use-file-picker: 2.1.2(react@19.3.1)
-      zod: 4.6.7
-    optionalDependencies:
-      react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@babel/template'
-      - '@emoji-mart/data'
-      - '@playwright/test'
-      - '@types/hoist-non-react-statics'
-      - '@types/lodash'
-      - '@types/node'
-      - '@types/react'
-      - '@types/react-dom'
-      - immer
-      - react-native
-      - scheduler
-      - supports-color
-      - typescript
-      - use-sync-external-store
+      - vite
 
   '@plone/publicui@1.0.0-alpha.17(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/blocks': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/client': 2.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/helpers': 2.0.0-alpha.12(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/layout': 1.0.0-alpha.23(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/blocks': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/client': 2.0.0-alpha.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/helpers': 2.0.0-alpha.14(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/layout': 1.0.0-alpha.25(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(i18next@26.7.2(typescript@5.9.3))(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/react-router': 2.0.0-alpha.11(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/theming': 1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/theming': 1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       clsx: 2.1.1
       i18next: 26.7.2(typescript@5.9.3)
       react: 19.3.1
@@ -9507,7 +9303,7 @@ snapshots:
   '@plone/quanta@1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@internationalized/date': 3.12.4
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       clsx: 2.1.1
       react: 19.3.1
       react-aria-components: 1.22.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9527,9 +9323,9 @@ snapshots:
 
   '@plone/react-router@2.0.0-alpha.11(@react-router/dev@8.5.0(react-router@8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/client': 2.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/client': 2.0.0-alpha.16(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/types': 3.0.0-alpha.13(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@plone/types': 3.0.0-alpha.15(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-router: 8.5.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     optionalDependencies:
@@ -9578,7 +9374,7 @@ snapshots:
       - debug
       - supports-color
 
-  '@plone/skin-tuner@1.0.0-alpha.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/skin-tuner@1.0.0-alpha.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       react: 19.3.1
@@ -9587,10 +9383,10 @@ snapshots:
       - supports-color
       - vite
 
-  '@plone/theming@1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@plone/theming@1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@plone/components': 5.0.0-alpha.9(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/icons': 1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/components': 5.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/icons': 1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/quanta': 1.0.0-alpha.10(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       react: 19.3.1
@@ -9608,22 +9404,16 @@ snapshots:
       - typescript
       - vite
 
-  '@plone/types@3.0.0-alpha.13(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@plone/types@3.0.0-alpha.15(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
     optionalDependencies:
       react-dom: 19.3.1(react@19.3.1)
 
-  '@plone/types@3.0.0-alpha.14(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@plone/xmas-theme@1.0.0-alpha.4(4412e414777a82485b7efce9c4dfe373)':
     dependencies:
-      react: 19.3.1
-    optionalDependencies:
-      react-dom: 19.3.1(react@19.3.1)
-
-  '@plone/xmas-theme@1.0.0-alpha.3(81b9e2b25ca01699e955f43f2d3c6229)':
-    dependencies:
-      '@plone/agave': 1.0.0-alpha.13(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
-      '@plone/plate': 1.0.0-alpha.34(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.6(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))
+      '@plone/agave': 1.0.0-alpha.14(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@plone/plate': 1.0.0-alpha.35(@babel/core@7.29.16(supports-color@7.2.0))(@babel/template@7.29.7)(@emoji-mart/data@1.2.1)(@playwright/test@1.65.1)(@plone/icons@1.0.0-alpha.7(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@plone/registry@4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)))(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(@types/node@26.6.11)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(immer@10.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)(supports-color@7.2.0)(typescript@5.9.3)(use-sync-external-store@1.7.0(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@plone/registry': 4.0.0-alpha.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@7.2.0)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
       class-variance-authority: 0.7.1

@@ -36,8 +36,8 @@
   },
   "dependencies": {
     "@plone/aurora": "catalog:",
-    "@plone/skin-tuner": "1.0.0-alpha.2",
-    "@plone/xmas-theme": "1.0.0-alpha.3",
+    "@plone/skin-tuner": "1.0.0-alpha.3",
+    "@plone/xmas-theme": "1.0.0-alpha.4",
     "plone-aurora-demo": "workspace:*",
     "react": "catalog:",
     "react-dom": "catalog:",
