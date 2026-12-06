@@ -1,0 +1,1 @@
+Update Aurora to 1.0.0-alpha.35, which overrides the `@plone/*` packages of its catalog so the app gets one copy of each, `@plone/xmas-theme` to 1.0.0-alpha.4, and `@plone/skin-tuner` to 1.0.0-alpha.3. @sneridagh
