@@ -9,7 +9,19 @@ on:
       - ".github/workflows/frontend.yml"
       - ".github/workflows/aurora.yml"
       - "devops/stacks/seven.plone.org.yml"
+  # Check the Aurora frontend, and build its image without pushing it, in pull
+  # requests. The deploy job only runs on `main`.
+  pull_request:
+    paths:
+      - "frontend-aurora/**"
+      - ".github/workflows/frontend.yml"
+      - ".github/workflows/aurora.yml"
+      - "devops/stacks/seven.plone.org.yml"
   workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
   IMAGE_NAME_PREFIX: ghcr.io/plone/demo-aurora
@@ -59,6 +71,94 @@ jobs:
           # echo 'backend: ${{ steps.filter.outputs.backend }}'
           echo 'frontend: ${{ steps.filter.outputs.frontend }}'
 
+  # The add-on's own workflows in `frontend-aurora/.github/workflows` never
+  # run: GitHub only reads the workflows of the repository's root. This job
+  # runs their checks.
+  code-analysis:
+    name: Aurora code analysis
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./frontend-aurora
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # The changelog check compares the branch with the base branch
+          fetch-depth: 0
+
+      - name: Use Node.js ${{ env.NODE_VERSION }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Enable corepack
+        run: |
+          npm install --global corepack@latest
+          corepack enable
+
+      - name: Get pnpm store directory
+        run: |
+          echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_ENV
+
+      - uses: actions/cache@v4
+        name: Setup pnpm cache
+        with:
+          path: ${{ env.STORE_PATH }}
+          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('frontend-aurora/pnpm-lock.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-pnpm-store-
+
+      - name: Install dependencies
+        run: make install
+
+      - name: Linting
+        id: lint
+        if: ${{ success() || failure() }}
+        run: make lint
+
+      - name: Type checking
+        id: typecheck
+        if: ${{ success() || failure() }}
+        run: make typecheck
+
+      - name: i18n sync
+        id: i18n
+        if: ${{ success() || failure() }}
+        run: make ci-i18n
+
+      - name: Unit tests
+        id: unit
+        if: ${{ success() || failure() }}
+        run: make ci-test
+
+      - name: Setup uv
+        if: ${{ github.event_name == 'pull_request' }}
+        uses: astral-sh/setup-uv@v6
+
+      - name: Changelog fragment
+        id: changelog
+        if: ${{ github.event_name == 'pull_request' && (success() || failure()) }}
+        # towncrier resolves the changed files from the root of the repository
+        working-directory: .
+        env:
+          BASE_BRANCH: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags origin ${BASE_BRANCH}
+          uvx towncrier check --dir frontend-aurora/packages/plone-aurora-demo --compare-with origin/${BASE_BRANCH}
+
+      - name: Report
+        if: ${{ success() || failure() }}
+        run: |
+          echo '# Aurora code analysis' >> $GITHUB_STEP_SUMMARY
+          echo '| Check | Status |' >> $GITHUB_STEP_SUMMARY
+          echo '| --- | --- |' >> $GITHUB_STEP_SUMMARY
+          echo '| Lint | ${{ steps.lint.outcome }} |' >> $GITHUB_STEP_SUMMARY
+          echo '| Types | ${{ steps.typecheck.outcome }} |' >> $GITHUB_STEP_SUMMARY
+          echo '| i18n | ${{ steps.i18n.outcome }} |' >> $GITHUB_STEP_SUMMARY
+          echo '| Unit tests | ${{ steps.unit.outcome }} |' >> $GITHUB_STEP_SUMMARY
+          echo '| Changelog | ${{ steps.changelog.outcome }} |' >> $GITHUB_STEP_SUMMARY
+
   # backend:
   #   uses: ./.github/workflows/backend.yml
   #   needs:
@@ -78,6 +178,7 @@ jobs:
     uses: ./.github/workflows/frontend.yml
     needs:
       - config
+      - code-analysis
     with:
       base-tag: ${{ needs.config.outputs.BASE_TAG }}
       image-name-prefix: ${{ needs.config.outputs.IMAGE_NAME_PREFIX }}
@@ -124,6 +225,7 @@ jobs:
     runs-on: ubuntu-latest
     needs:
       - config
+      - code-analysis
       - frontend
       - deploy
     steps:
@@ -133,5 +235,6 @@ jobs:
           echo '| Job ID | Conclusion |' >> $GITHUB_STEP_SUMMARY
           echo '| --- | --- |' >> $GITHUB_STEP_SUMMARY
           echo '| config | ${{ needs.config.result }} |' >> $GITHUB_STEP_SUMMARY
+          echo '| code-analysis | ${{ needs.code-analysis.result }} |' >> $GITHUB_STEP_SUMMARY
           # echo '| backend | ${{ needs.backend.result }} |' >> $GITHUB_STEP_SUMMARY
           echo '| frontend | ${{ needs.frontend.result }} |' >> $GITHUB_STEP_SUMMARY
