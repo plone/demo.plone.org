@@ -1,3 +1,7 @@
+# 2026-12-10
+
+- Add a separate backend for the Aurora demo, `backend-aurora`, with the `plone.volto:aurora` profile. Rename the `seven` stack to `aurora-demo-plone-org`. @sneridagh
+
 # 2026-11-11
 
 - Remove use of `pkg_resources`.  @mauritsvanrees

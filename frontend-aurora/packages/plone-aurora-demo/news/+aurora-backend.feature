@@ -1,0 +1,1 @@
+Give the Aurora demo its own backend, `backend-aurora`, which applies the `plone.volto:aurora` profile and uses Plone 6.2.3 with `plone.restapi` 10.3.0 and `plone.volto` 6.2.1. Rename the `seven` stack to `aurora-demo-plone-org`, keep the backend off the public network, and remove the Volto editing frontend at edit-seven.demo.plone.org. @sneridagh

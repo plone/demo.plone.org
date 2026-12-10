@@ -5,18 +5,22 @@ on:
     branches:
       - main
     paths:
+      - "backend-aurora/**"
       - "frontend-aurora/**"
+      - ".github/workflows/backend.yml"
       - ".github/workflows/frontend.yml"
       - ".github/workflows/aurora.yml"
-      - "devops/stacks/seven.plone.org.yml"
-  # Check the Aurora frontend, and build its image without pushing it, in pull
-  # requests. The deploy job only runs on `main`.
+      - "devops/stacks/aurora.demo.plone.org.yml"
+  # Check the Aurora frontend, and build the backend and frontend images without
+  # pushing them, in pull requests. The deploy job only runs on `main`.
   pull_request:
     paths:
+      - "backend-aurora/**"
       - "frontend-aurora/**"
+      - ".github/workflows/backend.yml"
       - ".github/workflows/frontend.yml"
       - ".github/workflows/aurora.yml"
-      - "devops/stacks/seven.plone.org.yml"
+      - "devops/stacks/aurora.demo.plone.org.yml"
   workflow_dispatch:
 
 concurrency:
@@ -48,7 +52,7 @@ jobs:
         id: vars
         run: |
           echo "BASE_TAG=sha-$(git rev-parse --short HEAD)" >> $GITHUB_OUTPUT
-          echo "PLONE_VERSION=$(cat backend/version.txt)" >> $GITHUB_OUTPUT
+          echo "PLONE_VERSION=$(cat backend-aurora/version.txt)" >> $GITHUB_OUTPUT
           python3 -c 'import json; data = json.load(open("./frontend/mrs.developer.json")); print("VOLTO_VERSION=" + (data["core"].get("tag") or "latest"))' >> $GITHUB_OUTPUT
 
       # - uses: dorny/paths-filter@v3
@@ -57,7 +61,7 @@ jobs:
       #     base: scaffold_update
       #     filters: |
       #       backend:
-      #         - 'backend-volto/**'
+      #         - 'backend-aurora/**'
       #         - '.github/workflows/backend.yml'
       #       frontend:
       #         - 'frontend-aurora/**'
@@ -159,20 +163,20 @@ jobs:
           echo '| Unit tests | ${{ steps.unit.outcome }} |' >> $GITHUB_STEP_SUMMARY
           echo '| Changelog | ${{ steps.changelog.outcome }} |' >> $GITHUB_STEP_SUMMARY
 
-  # backend:
-  #   uses: ./.github/workflows/backend.yml
-  #   needs:
-  #       - config
-  #   with:
-  #       base-tag: ${{ needs.config.outputs.BASE_TAG }}
-  #       image-name-prefix: ${{ needs.config.outputs.IMAGE_NAME_PREFIX }}
-  #       image-name-suffix: backend
-  #       python-version: ${{ needs.config.outputs.PYTHON_VERSION }}
-  #       plone-version: ${{ needs.config.outputs.PLONE_VERSION }}
-  #   if: ${{ needs.config.outputs.backend == 'true' }}
-  #   permissions:
-  #     contents: read
-  #     packages: write
+  backend:
+    uses: ./.github/workflows/backend.yml
+    needs:
+      - config
+    with:
+      base-tag: ${{ needs.config.outputs.BASE_TAG }}
+      image-name-prefix: ${{ needs.config.outputs.IMAGE_NAME_PREFIX }}
+      image-name-suffix: backend
+      python-version: ${{ needs.config.outputs.PYTHON_VERSION }}
+      plone-version: ${{ needs.config.outputs.PLONE_VERSION }}
+      build-dir: backend-aurora
+    permissions:
+      contents: read
+      packages: write
 
   frontend:
     uses: ./.github/workflows/frontend.yml
@@ -194,10 +198,8 @@ jobs:
 
   deploy:
     runs-on: ubuntu-latest
-    # this is overcomplicated for now, but allows us to re'add a custom backend again later
-    #if: ${{ always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !contains(needs.*.result, 'failure') }}
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: [config, frontend]
+    needs: [config, backend, frontend]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -212,8 +214,8 @@ jobs:
           remote_port: ${{ vars.DEPLOY_PORT }}
           remote_user: ${{ vars.DEPLOY_USER }}
           remote_private_key: ${{ secrets.DEPLOY_SSH }}
-          stack_file: devops/stacks/seven.plone.org.yml
-          stack_name: seven-plone-org
+          stack_file: devops/stacks/aurora.demo.plone.org.yml
+          stack_name: aurora-demo-plone-org
           stack_param: latest
           env_file: |
             COOKIE_SECRET=${{ secrets.COOKIE_SECRET }}
@@ -226,6 +228,7 @@ jobs:
     needs:
       - config
       - code-analysis
+      - backend
       - frontend
       - deploy
     steps:
@@ -236,5 +239,5 @@ jobs:
           echo '| --- | --- |' >> $GITHUB_STEP_SUMMARY
           echo '| config | ${{ needs.config.result }} |' >> $GITHUB_STEP_SUMMARY
           echo '| code-analysis | ${{ needs.code-analysis.result }} |' >> $GITHUB_STEP_SUMMARY
-          # echo '| backend | ${{ needs.backend.result }} |' >> $GITHUB_STEP_SUMMARY
+          echo '| backend | ${{ needs.backend.result }} |' >> $GITHUB_STEP_SUMMARY
           echo '| frontend | ${{ needs.frontend.result }} |' >> $GITHUB_STEP_SUMMARY
