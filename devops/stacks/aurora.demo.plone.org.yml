@@ -1,0 +1,68 @@
+---
+version: '3.8'
+
+services:
+
+  frontend:
+    image: ghcr.io/plone/demo-aurora-frontend:${STACK_PARAM:-latest}
+    environment:
+      PLONE_API_PATH: http://aurora-demo-plone-org_backend:8080/Plone
+      PLONE_INTERNAL_API_PATH: http://aurora-demo-plone-org_backend:8080/Plone
+      COOKIE_SECRET: ${COOKIE_SECRET:?COOKIE_SECRET is required}
+    networks:
+      - demoaurora
+      - public
+    deploy:
+      replicas: 1
+      update_config:
+        parallelism: 1
+        delay: 5s
+        order: start-first
+      labels:
+        - traefik.enable=true
+        - traefik.docker.network=public
+        - traefik.constraint-label=public
+        # Service
+        - traefik.http.services.svc-demo-aurora-frontend.loadbalancer.server.port=3000
+        # Routers
+        ## /
+        - traefik.http.routers.rt-demo-aurora-frontend.rule=Host(`aurora.demo.plone.org`)
+        - traefik.http.routers.rt-demo-aurora-frontend.entrypoints=https
+        - traefik.http.routers.rt-demo-aurora-frontend.tls=true
+        - traefik.http.routers.rt-demo-aurora-frontend.tls.certresolver=le
+        - traefik.http.routers.rt-demo-aurora-frontend.service=svc-demo-aurora-frontend
+        - traefik.http.routers.rt-demo-aurora-frontend.middlewares=gzip
+        - traefik.http.routers.rt-demo-aurora-frontend.priority=100
+
+        ## Redirect the old seven.demo.plone.org host to aurora.demo.plone.org
+        - "traefik.http.middlewares.mw-redirect-seven-to-aurora.redirectregex.regex=^https://seven.demo.plone.org(.*)"
+        - "traefik.http.middlewares.mw-redirect-seven-to-aurora.redirectregex.replacement=https://aurora.demo.plone.org$$1"
+        - "traefik.http.middlewares.mw-redirect-seven-to-aurora.redirectregex.permanent=true"
+        - traefik.http.routers.rt-redirect-seven-to-aurora.rule=Host(`seven.demo.plone.org`)
+        - traefik.http.routers.rt-redirect-seven-to-aurora.entrypoints=https
+        - traefik.http.routers.rt-redirect-seven-to-aurora.tls=true
+        - traefik.http.routers.rt-redirect-seven-to-aurora.tls.certresolver=le
+        - traefik.http.routers.rt-redirect-seven-to-aurora.middlewares=mw-redirect-seven-to-aurora
+        - traefik.http.routers.rt-redirect-seven-to-aurora.priority=1
+
+  backend:
+    # Aurora only calls the backend from its own server, so the backend is
+    # only on the stack's internal network, with no public route or hostname.
+    image: ghcr.io/plone/demo-aurora-backend:${STACK_PARAM:-latest}
+    networks:
+      - demoaurora
+    deploy:
+      # Just one, as we do not have a shared database
+      replicas: 1
+      placement:
+        constraints:
+          - node.labels.type == app
+
+networks:
+  public:
+    external: true
+    name: public
+
+  demoaurora:
+    internal: true
+    driver: overlay
