@@ -44,7 +44,7 @@
     "@id": "/",
     "@type": "Plone Site",
     "UID": "plone_site_root",
-    "description": "This site is Plone 6 with Plone Aurora for its frontend.",
+    "description": "This site is Plone with Plone Aurora as its frontend.",
     "title": "Welcome to Plone Aurora!",
     "type_title": "Plone Site"
   },

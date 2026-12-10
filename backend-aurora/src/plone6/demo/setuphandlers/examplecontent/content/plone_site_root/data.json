@@ -19,7 +19,7 @@
           "type": "p",
           "children": [
             {
-              "text": "You can use this site to test Plone 6 with "
+              "text": "You can use this site to try "
             },
             {
               "text": "Plone Aurora",
@@ -179,7 +179,7 @@
               "url": "https://demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone 6"
+                  "text": "Plone with Volto and the Volto Light Theme"
                 }
               ]
             },
@@ -201,7 +201,7 @@
               "url": "https://volto.demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone 6 Volto without add-ons"
+                  "text": "Plone with Volto, without add-ons"
                 }
               ]
             },
@@ -223,7 +223,7 @@
               "url": "https://classic.demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone 6 Classic UI"
+                  "text": "Plone with Classic UI"
                 }
               ]
             },
@@ -245,7 +245,7 @@
               "url": "https://aurora.demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone 6 Aurora (this site)"
+                  "text": "Plone Aurora (this site)"
                 }
               ]
             },
@@ -519,7 +519,7 @@
   "creators": [
     "admin"
   ],
-  "description": "This site is Plone 6 with Plone Aurora for its frontend.",
+  "description": "This site is Plone with Plone Aurora as its frontend.",
   "effective": null,
   "exclude_from_nav": false,
   "expires": null,
