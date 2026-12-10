@@ -179,7 +179,7 @@
               "url": "https://demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone with Volto and the Volto Light Theme"
+                  "text": "Plone 6"
                 }
               ]
             },
@@ -201,7 +201,7 @@
               "url": "https://volto.demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone with Volto, without add-ons"
+                  "text": "Plone 6 Volto without add-ons"
                 }
               ]
             },
@@ -223,7 +223,7 @@
               "url": "https://classic.demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone with Classic UI"
+                  "text": "Plone 6 Classic UI"
                 }
               ]
             },
@@ -245,7 +245,7 @@
               "url": "https://aurora.demo.plone.org/",
               "children": [
                 {
-                  "text": "Plone Aurora"
+                  "text": "Plone Aurora (this site)"
                 }
               ]
             },
