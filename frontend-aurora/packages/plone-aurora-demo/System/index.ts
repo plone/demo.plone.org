@@ -13,6 +13,8 @@ const SystemBlockInfo = {
   view: SystemBlockView,
   edit: React.lazy(() => import('./SystemBlockEdit')),
   category: 'common',
+  // A list of versions reads like text, so the block is as wide as text.
+  defaultBlockWidth: 'narrow',
   icon: InfoIcon,
 } satisfies Partial<BlockConfigBase>;
 

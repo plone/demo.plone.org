@@ -84,6 +84,7 @@
         {
           "type": "callout",
           "icon": "\u26a0\ufe0f",
+          "blockWidth": "narrow",
           "children": [
             {
               "text": "Disclaimer",
