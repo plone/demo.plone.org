@@ -1,7 +1,7 @@
 # 2026-12-10
 
 - Add a separate backend for the Aurora demo, `backend-aurora`, with the `plone.volto:aurora` profile. Rename the `seven` stack to `aurora-demo-plone-org`. @sneridagh
-- Add a manual workflow that removes the old `seven-plone-org` stack, which still served aurora.demo.plone.org next to the new stack. @sneridagh
+- Remove the old `seven-plone-org` stack, which still served aurora.demo.plone.org next to the new stack. @sneridagh
 
 # 2026-11-11
 
