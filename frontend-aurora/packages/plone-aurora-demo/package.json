@@ -27,10 +27,12 @@
     "release-alpha": "release-it --preRelease=alpha"
   },
   "peerDependencies": {
+    "@plone/aurora": "catalog:",
     "@plone/registry": "catalog:",
     "i18next": "catalog:",
     "react": "catalog:",
-    "react-dom": "catalog:"
+    "react-dom": "catalog:",
+    "react-router": "catalog:"
   },
   "devDependencies": {
     "@plone/icons": "catalog:",

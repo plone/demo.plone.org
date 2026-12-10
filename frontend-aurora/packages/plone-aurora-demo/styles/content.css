@@ -29,3 +29,15 @@
  *   color: var(--brand);
  * }
  */
+
+/* System block */
+:where(.block-system__list) {
+  margin: 0;
+  font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+  list-style: disc;
+  padding-inline-start: 1rem;
+}
+
+:where(.block-system__note) {
+  margin: 0.5rem 0 0;
+}
