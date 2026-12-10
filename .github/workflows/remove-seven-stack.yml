@@ -1,0 +1,44 @@
+name: Remove the old seven stack
+
+# The Aurora demo stack was renamed from `seven-plone-org` to
+# `aurora-demo-plone-org`. `docker stack deploy` does not remove the stack under
+# the old name, and both stacks define the same Traefik router and service for
+# aurora.demo.plone.org, so Traefik sends requests to both frontends in turn.
+# Run this once by hand to remove the old stack. It can be deleted afterwards.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove the seven-plone-org stack
+        env:
+          DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ vars.DEPLOY_PORT }}
+          DEPLOY_USER: ${{ vars.DEPLOY_USER }}
+          DEPLOY_SSH: ${{ secrets.DEPLOY_SSH }}
+        run: |
+          set -euo pipefail
+          key="$RUNNER_TEMP/deploy_key"
+          install -m 600 /dev/null "$key"
+          printf '%s\n' "$DEPLOY_SSH" > "$key"
+          remote() {
+            ssh -i "$key" -p "${DEPLOY_PORT:-22}" \
+              -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
+              "$DEPLOY_USER@$DEPLOY_HOST" "$@"
+          }
+          echo "Stacks before:"
+          remote docker stack ls
+          if remote docker stack ls --format '{{.Name}}' | grep -qx seven-plone-org; then
+            remote docker stack rm seven-plone-org
+          else
+            echo "The seven-plone-org stack is not deployed, nothing to remove."
+          fi
+          echo "Stacks after:"
+          remote docker stack ls
+          rm -f "$key"
