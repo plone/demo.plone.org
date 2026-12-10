@@ -19,14 +19,14 @@
           "type": "p",
           "children": [
             {
-              "text": "You can use this site to try "
+              "text": "This is a demo of "
             },
             {
               "text": "Plone Aurora",
               "bold": true
             },
             {
-              "text": ", the next-generation frontend for Plone, and its new editor."
+              "text": ", the new frontend for Plone. Log in, edit the pages and see what it can do."
             }
           ]
         },
