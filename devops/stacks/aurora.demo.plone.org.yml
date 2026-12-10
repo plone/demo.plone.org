@@ -57,6 +57,12 @@ services:
       placement:
         constraints:
           - node.labels.type == app
+      labels:
+        # Reset the demo content every 6 hours. The site is created when the
+        # image is built, and /data is not mounted, so swarm-cronjob's forced
+        # update starts a new container with the content of the image.
+        - swarm.cronjob.enable=true
+        - swarm.cronjob.schedule=0 */6 * * *
 
 networks:
   public:
