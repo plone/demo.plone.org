@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 ARG SEED=1000
-ARG PLONE_VERSION=6.2.3
+ARG PLONE_VERSION=6.2.4
 FROM plone/server-builder:${PLONE_VERSION} AS builder
 
 WORKDIR /app

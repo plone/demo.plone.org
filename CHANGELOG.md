@@ -1,3 +1,7 @@
+# 2026-12-15
+
+- Update to Plone 6.2.4. The Aurora backend now uses the `plone.restapi` and `plone.volto` versions of Plone 6.2.4 instead of its own overrides. @sneridagh
+
 # 2026-12-10
 
 - Add a separate backend for the Aurora demo, `backend-aurora`, with the `plone.volto:aurora` profile. Rename the `seven` stack to `aurora-demo-plone-org`. @sneridagh
